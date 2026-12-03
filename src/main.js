@@ -20,7 +20,6 @@ import {
   saveSttSettings,
 } from './settings.js'
 import { isNativeApp, nativePlatformLabel, releaseAudioSession } from './nativeSpeech.js'
-import { sameMeaning } from './meaning.js'
 
 const state = {
   view: 'home', // 'home' | 'practice' | 'settings'
@@ -53,7 +52,7 @@ const state = {
 }
 
 const app = document.querySelector('#app')
-const APP_VERSION = 'v28'
+const APP_VERSION = 'v29'
 const TTS_LANG = 'zh-TW'
 const TTS_RELEASE_MS = 0
 
@@ -66,37 +65,99 @@ function normalize(text) {
     .trim()
 }
 
-/**
- * Pass when meaning matches (exact, listed alts, or same-meaning paraphrase).
- * Completely wrong words / wrong meaning still fail. ASR text is always shown.
- */
-function isMatch(heard, expected, alts = []) {
-  const h = normalize(heard)
-  if (!h) return false
-  const candidates = [expected, ...(alts || [])].map(normalize).filter(Boolean)
-  if (candidates.includes(h)) return true
-  return sameMeaning(heard, expected, alts)
+/** Expand true contractions only (I'm ↔ I am). No slang, no synonym rewrite. */
+function expandContractions(text) {
+  let t = text
+  const pairs = [
+    [/\bwhat's\b/g, 'what is'],
+    [/\bwho's\b/g, 'who is'],
+    [/\bwhere's\b/g, 'where is'],
+    [/\bhow's\b/g, 'how is'],
+    [/\bthat's\b/g, 'that is'],
+    [/\bthere's\b/g, 'there is'],
+    [/\bhere's\b/g, 'here is'],
+    [/\bit's\b/g, 'it is'],
+    [/\bi'm\b/g, 'i am'],
+    [/\byou're\b/g, 'you are'],
+    [/\bwe're\b/g, 'we are'],
+    [/\bthey're\b/g, 'they are'],
+    [/\bi've\b/g, 'i have'],
+    [/\byou've\b/g, 'you have'],
+    [/\bwe've\b/g, 'we have'],
+    [/\bthey've\b/g, 'they have'],
+    [/\bi'll\b/g, 'i will'],
+    [/\byou'll\b/g, 'you will'],
+    [/\bwe'll\b/g, 'we will'],
+    [/\bthey'll\b/g, 'they will'],
+    [/\bi'd\b/g, 'i would'],
+    [/\byou'd\b/g, 'you would'],
+    [/\bwe'd\b/g, 'we would'],
+    [/\bthey'd\b/g, 'they would'],
+    [/\bdon't\b/g, 'do not'],
+    [/\bdoesn't\b/g, 'does not'],
+    [/\bdidn't\b/g, 'did not'],
+    [/\bcan't\b/g, 'cannot'],
+    [/\bwon't\b/g, 'will not'],
+    [/\bisn't\b/g, 'is not'],
+    [/\baren't\b/g, 'are not'],
+    [/\bwasn't\b/g, 'was not'],
+    [/\bweren't\b/g, 'were not'],
+    [/\bhaven't\b/g, 'have not'],
+    [/\bhasn't\b/g, 'has not'],
+    [/\bhadn't\b/g, 'had not'],
+    [/\bcouldn't\b/g, 'could not'],
+    [/\bwouldn't\b/g, 'would not'],
+    [/\bshouldn't\b/g, 'should not'],
+    [/\blet's\b/g, 'let us'],
+  ]
+  for (const [re, to] of pairs) t = t.replace(re, to)
+  return t.replace(/\s+/g, ' ').trim()
 }
 
-/** Highlight which heard words match the target sentence. */
-function buildHeardCompareHtml(heard, expected, passed) {
+/** Standard grading form: punctuation-insensitive + contraction-normalized. */
+function standardForm(text) {
+  return expandContractions(normalize(text))
+}
+
+/**
+ * Pass only if heard matches a listed standard answer (en or alts).
+ * Grammar-correct alternatives must be listed in alts — no fuzzy "same meaning".
+ * Wrong ASR / wrong pronunciation that yields different words will NOT pass.
+ */
+function isMatch(heard, expected, alts = []) {
+  const h = standardForm(heard)
+  if (!h) return false
+  const candidates = [expected, ...(alts || [])].map(standardForm).filter(Boolean)
+  return candidates.includes(h)
+}
+
+/** Highlight which heard words appear in any accepted standard answer. */
+function buildHeardCompareHtml(heard, expected, alts = [], passed = false) {
   const raw = String(heard || '').trim()
   if (!raw) return '—'
   if (passed) {
     return `<span class="w ok">${escapeHtml(raw)}</span>`
   }
-  const expectedSet = new Set(normalize(expected).split(' ').filter(Boolean))
-  // Keep original spacing tokens for display when possible.
+  const allowed = new Set()
+  for (const cand of [expected, ...(alts || [])]) {
+    for (const w of standardForm(cand).split(' ').filter(Boolean)) allowed.add(w)
+  }
   const parts = raw.split(/(\s+)/)
   return parts
     .map((part) => {
       if (/^\s+$/.test(part)) return part
-      const key = normalize(part)
+      const key = standardForm(part)
       if (!key) return escapeHtml(part)
-      const ok = expectedSet.has(key)
-      return `<span class="w ${ok ? 'ok' : 'bad'}" title="${ok ? '正確' : '與此句不符'}">${escapeHtml(part)}</span>`
+      const ok = allowed.has(key)
+      return `<span class="w ${ok ? 'ok' : 'bad'}" title="${ok ? '出現在標準答案' : '不是標準答案裡的字'}">${escapeHtml(part)}</span>`
     })
     .join('')
+}
+
+function acceptedAnswersHint(expected, alts = []) {
+  const list = [expected, ...(alts || [])].map((s) => String(s || '').trim()).filter(Boolean)
+  if (list.length <= 1) return expected
+  return `${list[0]}（也可：${list.slice(1).join(' / ')}）`
 }
 
 function pickRandom(excludeId) {
@@ -618,7 +679,7 @@ function evaluateAnswer(heard) {
   const expected = state.current.en
   const alts = state.current.alts || []
   const passed = isMatch(heard, expected, alts)
-  state.lastCompareHtml = buildHeardCompareHtml(heard, expected, passed)
+  state.lastCompareHtml = buildHeardCompareHtml(heard, expected, alts, passed)
 
   if (passed) {
     state.awaitingRetry = false
@@ -626,7 +687,7 @@ function evaluateAnswer(heard) {
     state.correctCount += 1
     state.feedback = {
       type: 'good',
-      message: '意思對了！請看下方「系統聽到的字」，再自己按「下一題」。',
+      message: '標準說法正確！請看下方「系統聽到的字」，再自己按「下一題」。',
     }
     render('full')
     return
@@ -636,8 +697,9 @@ function evaluateAnswer(heard) {
   state.roundPassed = false
   state.feedback = {
     type: 'bad',
-    message: '意思不對，不能下一題。紅色是系統聽到但不符的字；請再講一次或打字。',
-    answer: expected,
+    message:
+      '不是標準說法（或發音辨識不對），不能下一題。紅字＝不在正解裡；請再講一次或打字。',
+    answer: acceptedAnswersHint(expected, alts),
   }
   render('full')
 }
@@ -794,7 +856,7 @@ function renderHome() {
     <div class="shell">
       <section class="hero">
         <h1 class="brand"><span>Speak Chinese → Answer English</span>對練 <small class="ver">${APP_VERSION}</small></h1>
-        <p class="lede">機器讀中文（台灣），你講英文。意思對就算過關（同義說法可）；答對後請自己按「下一題」。已收錄你筆記本裡的 ${total} 句。</p>
+        <p class="lede">機器讀中文（台灣），你講英文。必須是文法正確的標準說法才過關（一題可有多個正解）；發音辨識錯不能過。答對後請自己按「下一題」。已收錄你筆記本裡的 ${total} 句。</p>
         ${
           cloudReady
             ? `<p class="hint">語音：雲端辨識已開啟（類似 Google 翻譯等級）。</p>`
@@ -955,7 +1017,7 @@ function renderPractice() {
             <button class="btn btn-primary" data-action="submit-typed" type="button" ${state.roundPassed ? 'disabled' : ''}>提交</button>
           </div>
         </div>
-        <p class="hint">規則：意思對就算過關（例如 When / What time 同義）；答對後不會自動跳題，請自己按「下一題」。紅字＝聽到但不對。</p>
+        <p class="hint">規則：必須講出文法正確的標準句（可有多個正解）；差不多聽得懂不算過；發音不準導致辨識錯也不算。答對後自己按「下一題」。紅字＝不在正解裡。</p>
         ${
           isNativeApp()
             ? `<p class="hint debug-perm">系統：${escapeHtml(nativePlatformLabel())} · ${
