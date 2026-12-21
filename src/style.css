@@ -569,8 +569,14 @@ button {
   line-height: 1.55;
 }
 
-.install-card b {
+.install-card b,
+.install-card a {
   color: #fff;
+  font-weight: 700;
+}
+
+.install-card a {
+  text-decoration: underline;
 }
 
 @media (max-width: 640px) {

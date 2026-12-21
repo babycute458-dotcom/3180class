@@ -52,7 +52,7 @@ const state = {
 }
 
 const app = document.querySelector('#app')
-const APP_VERSION = 'v29'
+const APP_VERSION = 'v30'
 const TTS_LANG = 'zh-TW'
 const TTS_RELEASE_MS = 0
 
@@ -839,17 +839,9 @@ function escapeHtml(str) {
     .replaceAll('"', '&quot;')
 }
 
-function isStandaloneApp() {
-  return (
-    window.matchMedia('(display-mode: standalone)').matches ||
-    window.navigator.standalone === true
-  )
-}
-
 function renderHome() {
   const total = SENTENCES.length
   const selectedCount = SENTENCES.filter((s) => state.selected.has(s.set)).length
-  const showInstall = isAppleMobile() && !isStandaloneApp() && !isNativeApp()
   const cloudReady = hasCloudSttKey(state.sttSettings)
 
   return `
@@ -865,14 +857,13 @@ function renderHome() {
                 <p>Google 翻譯用的是雲端辨識。請先點「語音設定」，免費申請 Groq 金鑰並貼上（約 2 分鐘），辨識會準很多。</p>
               </div>`
         }
-        ${
-          showInstall
-            ? `<div class="install-card">
-                <strong>沒有 Mac 也能裝 App（不上架）</strong>
-                <p>用 Windows + Sideloadly 安裝 iPhone App。步驟見 <b>APP-INSTALL.md</b>。</p>
-              </div>`
-            : ''
-        }
+        <div class="install-card">
+          <strong>iPhone App 安裝／重裝</strong>
+          <p>Windows 用 Sideloadly 安裝。下載
+            <a href="./duilian.ipa">iPhone 安裝檔（v30）</a>、
+            <a href="./duilian-app-install-notes.pdf">安裝筆記 PDF</a>。
+            免費 Apple ID 約每 7 天需重裝一次。</p>
+        </div>
         <div class="set-grid">
           ${SETS.map(
             (set) => `
@@ -1022,7 +1013,7 @@ function renderPractice() {
           isNativeApp()
             ? `<p class="hint debug-perm">系統：${escapeHtml(nativePlatformLabel())} · ${
                 hasCloudSttKey(state.sttSettings) ? 'Cloud STT' : '本機備援'
-              } v27</p>`
+              } ${APP_VERSION}</p>`
             : ''
         }
       </section>

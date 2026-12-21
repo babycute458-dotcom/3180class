@@ -3,17 +3,11 @@
 /** @type {Sentence[]} */
 export const SENTENCES = [
   { id: "w1", set: "work", zh: "我到了會先登入電腦。", en: "I log into my computer when I arrive." },
-  { id: "w2", set: "work", zh: "我每天早上都會看團隊日曆。", en: "I check the team calendar every morning.",
+  { id: "w2", set: "work", zh: "我每天早上都會看團隊日曆。", en: "I check the team calendar every morning." },
+  { id: "w3", set: "work", zh: "我先回復緊急的郵件。", en: "I reply to urgent emails first.",
     alts: [
-          "I bill the team calendar every morning."
-    ] },
-  { id: "w3", set: "work", zh: "我先回復緊急的郵件。", en: "I answer urgent emails first.",
-    alts: [
-          "I reply urgent emails first.",
-          "I respond urgent emails first.",
-          "I answer urgent mails first.",
-          "I reply urgent mails first.",
-          "I respond urgent mails first."
+          "I respond to urgent emails first.",
+          "I answer urgent emails first."
     ] },
   { id: "w4", set: "work", zh: "開始工作前我會先泡杯咖啡。", en: "I make a fresh cup of coffee before starting." },
   { id: "w5", set: "work", zh: "我通常會複習昨天的筆記。", en: "I usually review yesterday's notes." },
@@ -21,11 +15,7 @@ export const SENTENCES = [
   { id: "w7", set: "work", zh: "我會短暫休息來保持專注。", en: "I take short breaks to stay focused." },
   { id: "w8", set: "work", zh: "我中午前會回完所有郵件。", en: "I respond to all emails by noon.",
     alts: [
-          "I reply to all emails by noon.",
-          "I answer to all emails by noon.",
-          "I respond to all mails by noon.",
-          "I reply to all mails by noon.",
-          "I answer to all mails by noon."
+          "I reply to all emails by noon."
     ] },
   { id: "w9", set: "work", zh: "我會回顧本週的目標。", en: "I review my goals for the week." },
   { id: "w10", set: "work", zh: "我十點參加每日團隊會議。", en: "I join our daily team call at 10." },
@@ -37,26 +27,18 @@ export const SENTENCES = [
   { id: "w13", set: "work", zh: "每次會議後我會發出更新。", en: "I send out updates after each meeting." },
   { id: "w14", set: "work", zh: "午餐時我會去散步。", en: "I take a walk during lunch." },
   { id: "w15", set: "work", zh: "開會時我會關掉通知。", en: "I turn off notifications during meetings." },
-  { id: "w16", set: "work", zh: "下午我會檢查進度。", en: "I check my progress in the afternoon.",
-    alts: [
-          "I bill my progress in the afternoon."
-    ] },
+  { id: "w16", set: "work", zh: "下午我會檢查進度。", en: "I check my progress in the afternoon." },
   { id: "w17", set: "work", zh: "忙碌時段我會避免一心多用。", en: "I avoid multitasking during busy hours." },
   { id: "w18", set: "work", zh: "我會把重要檔案存到雲端。", en: "I save important documents to the cloud." },
   { id: "w19", set: "work", zh: "我下班前會回完訊息。", en: "I reply to messages before the end of the day.",
     alts: [
-          "I respond to messages before the end of the day.",
-          "I answer to messages before the end of the day."
+          "I respond to messages before the end of the day."
     ] },
   { id: "w20", set: "work", zh: "下午我會整理桌面。", en: "I organize my desk in the afternoon." },
-  { id: "w21", set: "work", zh: "離開前我通常會看明天的行程。", en: "I usually check tomorrow's schedule before leaving.",
-    alts: [
-          "I usually bill tomorrow's schedule before leaving."
-    ] },
+  { id: "w21", set: "work", zh: "離開前我通常會看明天的行程。", en: "I usually check tomorrow's schedule before leaving." },
   { id: "w22", set: "work", zh: "我會記下今天完成的事。", en: "I note down what I finished today.",
     alts: [
-          "I note down what I completed today.",
-          "I note down what I done today."
+          "I note down what I completed today."
     ] },
   { id: "w23", set: "work", zh: "我會準備明天會議的要點。", en: "I prepare talking points for tomorrow's meeting." },
   { id: "w24", set: "work", zh: "我五點會退出工作軟體。", en: "I log out of my work apps at 5." },
@@ -69,12 +51,7 @@ export const SENTENCES = [
   { id: "w28", set: "work", zh: "我通常坐同一班公交回家。", en: "I usually take the same bus home." },
   { id: "w29", set: "work", zh: "六點後我不看工作郵件。", en: "I don't check work emails after 6.",
     alts: [
-          "I do not check work emails after 6.",
-          "I don't check work mails after 6.",
-          "I don't bill work emails after 6.",
-          "I do not check work mails after 6.",
-          "I do not bill work emails after 6.",
-          "I don't bill work mails after 6."
+          "I do not check work emails after 6."
     ] },
   { id: "h1", set: "work", zh: "我大多時候從家裡帶午餐。", en: "I bring lunch from home most days." },
   { id: "h2", set: "work", zh: "我常喝水保持清醒。", en: "I drink water regularly to stay fresh." },
@@ -89,12 +66,7 @@ export const SENTENCES = [
   { id: "h8", set: "work", zh: "我每小時都會伸展一下腿。", en: "I stretch my legs every hour." },
   { id: "h9", set: "work", zh: "我會正確關機。", en: "I shut down my computer properly." },
   { id: "h10", set: "work", zh: "離開前我會關掉辦公室的燈。", en: "I turn off the office lights before I leave." },
-  { id: "e1", set: "easy", zh: "該起床了。", en: "Time to get up.",
-    alts: [
-          "Time to see up.",
-          "Time to know up.",
-          "Time to understand up."
-    ] },
+  { id: "e1", set: "easy", zh: "該起床了。", en: "Time to get up." },
   { id: "e2", set: "easy", zh: "我還很困。", en: "I'm still sleepy.",
     alts: [
           "I am still sleepy."
@@ -106,12 +78,7 @@ export const SENTENCES = [
     ] },
   { id: "e4", set: "easy", zh: "我刷牙。", en: "I brush my teeth." },
   { id: "e5", set: "easy", zh: "我梳頭。", en: "I comb my hair." },
-  { id: "e6", set: "easy", zh: "我很快穿好衣服。", en: "I get dressed quickly.",
-    alts: [
-          "I see dressed quickly.",
-          "I know dressed quickly.",
-          "I understand dressed quickly."
-    ] },
+  { id: "e6", set: "easy", zh: "我很快穿好衣服。", en: "I get dressed quickly." },
   { id: "e7", set: "easy", zh: "我鋪床。", en: "I make my bed." },
   { id: "e8", set: "easy", zh: "我燒點水。", en: "I boil some water." },
   { id: "e9", set: "easy", zh: "我倒一杯牛奶。", en: "I pour a glass of milk." },
@@ -123,15 +90,10 @@ export const SENTENCES = [
           "Can you fry an egg for me?"
     ] },
   { id: "e12", set: "easy", zh: "早餐好了。", en: "Breakfast is ready." },
-  { id: "e13", set: "easy", zh: "我吃吐司和蛋。", en: "I have toast and eggs.",
-    alts: [
-          "I've toast and eggs."
-    ] },
+  { id: "e13", set: "easy", zh: "我吃吐司和蛋。", en: "I have toast and eggs." },
   { id: "e14", set: "easy", zh: "我看一下手機。", en: "I check my phone.",
     alts: [
-          "I check my mobile.",
-          "I bill my phone.",
-          "I bill my mobile."
+          "I check my mobile."
     ] },
   { id: "e15", set: "easy", zh: "現在幾點了？", en: "What time is it?" },
   { id: "e16", set: "easy", zh: "我快遲到了。", en: "I'm running late.",
@@ -149,12 +111,7 @@ export const SENTENCES = [
     ] },
   { id: "e20", set: "easy", zh: "今天可能會下雨。", en: "It might rain today." },
   { id: "e21", set: "easy", zh: "我忘帶傘了。", en: "I forgot my umbrella." },
-  { id: "e22", set: "easy", zh: "我上公交車。", en: "I get on the bus.",
-    alts: [
-          "I see on the bus.",
-          "I know on the bus.",
-          "I understand on the bus."
-    ] },
+  { id: "e22", set: "easy", zh: "我上公交車。", en: "I get on the bus." },
   { id: "e23", set: "easy", zh: "我堵車了。", en: "I'm stuck in traffic.",
     alts: [
           "I am stuck in traffic.",
@@ -177,15 +134,7 @@ export const SENTENCES = [
           "Don't worry.",
           "No worries."
     ] },
-  { id: "e28", set: "easy", zh: "謝謝你，我很感激。", en: "I appreciate it.",
-    alts: [
-          "Thank you.",
-          "Thanks a lot.",
-          "Thanks.",
-          "Thank you a lot.",
-          "Thanks a ton.",
-          "Thanks a plenty."
-    ] },
+  { id: "e28", set: "easy", zh: "謝謝你，我很感激。", en: "I appreciate it." },
   { id: "e29", set: "easy", zh: "你真好。", en: "That's very kind.",
     alts: [
           "That is very kind."
@@ -193,44 +142,16 @@ export const SENTENCES = [
   { id: "e30", set: "easy", zh: "你今天怎麼樣？", en: "How are you today?" },
   { id: "e31", set: "easy", zh: "我挺好的。", en: "I'm pretty good.",
     alts: [
-          "I am pretty good.",
-          "I'm pretty great.",
-          "I'm pretty nice.",
-          "I am pretty great.",
-          "I am pretty nice."
+          "I am pretty good."
     ] },
   { id: "e32", set: "easy", zh: "見到你真高興。", en: "Good to see you.",
     alts: [
-          "Good to know you.",
-          "Good to understand you.",
-          "Good to get you.",
           "Great to see you.",
-          "Nice to see you.",
-          "Great to know you.",
-          "Nice to know you.",
-          "Great to understand you.",
-          "Nice to understand you.",
-          "Great to get you.",
-          "Nice to get you."
+          "Nice to see you."
     ] },
-  { id: "e33", set: "easy", zh: "我檢視郵件。", en: "I check my emails.",
-    alts: [
-          "I check my mails.",
-          "I bill my emails.",
-          "I bill my mails."
-    ] },
-  { id: "e34", set: "easy", zh: "我接電話。", en: "I answer the phone.",
-    alts: [
-          "I reply the phone.",
-          "I respond the phone.",
-          "I answer the mobile.",
-          "I reply the mobile.",
-          "I respond the mobile."
-    ] },
-  { id: "e35", set: "easy", zh: "我馬上有個會議。", en: "I have a meeting soon.",
-    alts: [
-          "I've a meeting soon."
-    ] },
+  { id: "e33", set: "easy", zh: "我檢視郵件。", en: "I check my emails." },
+  { id: "e34", set: "easy", zh: "我接電話。", en: "I answer the phone." },
+  { id: "e35", set: "easy", zh: "我馬上有個會議。", en: "I have a meeting soon." },
   { id: "e36", set: "easy", zh: "我稍後再打給你。", en: "I'll call you later.",
     alts: [
           "I will call you later.",
@@ -257,12 +178,9 @@ export const SENTENCES = [
     alts: [
           "That is a good idea.",
           "That's a great idea.",
-          "That's a nice idea.",
           "Good idea.",
           "That is a great idea.",
-          "That is a nice idea.",
-          "Great idea.",
-          "Nice idea."
+          "Great idea."
     ] },
   { id: "e42", set: "easy", zh: "我不這麼認為。", en: "I don't think so.",
     alts: [
@@ -276,11 +194,7 @@ export const SENTENCES = [
           "I get what you mean.",
           "I understand your point.",
           "I get your point.",
-          "I know your point.",
-          "I know what you mean",
-          "I understand what you mean",
-          "I get what you mean",
-          "I see what you mean"
+          "I know your point."
     ] },
   { id: "e44", set: "easy", zh: "讓我想想。", en: "Let me think about it." },
   { id: "e45", set: "easy", zh: "我休息一下。", en: "I take a break." },
@@ -290,8 +204,7 @@ export const SENTENCES = [
     ] },
   { id: "e47", set: "easy", zh: "我們出去吃吧。", en: "Let's eat out.",
     alts: [
-          "let us eat out.",
-          "let's eat out."
+          "Let us eat out."
     ] },
   { id: "e48", set: "easy", zh: "我準備好了。", en: "I'm ready to go.",
     alts: [
@@ -305,13 +218,7 @@ export const SENTENCES = [
   { id: "e51", set: "easy", zh: "我喜歡辣的。", en: "I like it spicy." },
   { id: "e52", set: "easy", zh: "我也要一樣的。", en: "I'll get the same.",
     alts: [
-          "I will get the same.",
-          "I'll see the same.",
-          "I'll know the same.",
-          "I'll understand the same.",
-          "I will see the same.",
-          "I will know the same.",
-          "I will understand the same."
+          "I will get the same."
     ] },
   { id: "e53", set: "easy", zh: "我需要更多餐巾紙。", en: "I need more napkins." },
   { id: "e54", set: "easy", zh: "真的很好吃。", en: "It's really delicious.",
@@ -326,12 +233,11 @@ export const SENTENCES = [
     alts: [
           "Let's split the check.",
           "Let's go Dutch.",
+          "Let us split the bill.",
+          "Let us split the check.",
+          "Let us go Dutch.",
           "Shall we split the bill?",
-          "let us split the bill.",
-          "let us split the check.",
-          "let us go Dutch.",
-          "Shall we split the check?",
-          "let's split the bill."
+          "Shall we split the check?"
     ] },
   { id: "e57", set: "easy", zh: "我用現金付。", en: "I'll pay in cash.",
     alts: [
@@ -339,37 +245,24 @@ export const SENTENCES = [
     ] },
   { id: "e58", set: "easy", zh: "我做完工作了。", en: "I finished my work.",
     alts: [
-          "I completed my work.",
-          "I done my work."
+          "I completed my work."
     ] },
   { id: "e59", set: "easy", zh: "我關掉電腦。", en: "I shut down my computer." },
   { id: "e60", set: "easy", zh: "我六點下班。", en: "I get off work at 6.",
     alts: [
-          "I see off work at 6.",
-          "I know off work at 6.",
-          "I understand off work at 6.",
           "I leave work at 6.",
           "I finish work at 6.",
           "I complete work at 6."
     ] },
-  { id: "e61", set: "easy", zh: "我得走了。", en: "I gotta go now.",
+  { id: "e61", set: "easy", zh: "我得走了。", en: "I have to go now.",
     alts: [
-          "I have to go now.",
           "I've got to go now.",
           "I need to go now.",
-          "I've to go now.",
           "I have got to go now."
     ] },
   { id: "e62", set: "easy", zh: "明天見。", en: "See you tomorrow.",
     alts: [
-          "Know you tomorrow.",
-          "Understand you tomorrow.",
-          "Get you tomorrow.",
-          "Catch you tomorrow.",
-          "See you tomorrow!",
-          "Know you tomorrow!",
-          "Understand you tomorrow!",
-          "Get you tomorrow!"
+          "Catch you tomorrow."
     ] },
   { id: "e63", set: "easy", zh: "我離開辦公室。", en: "I leave the office." },
   { id: "e64", set: "easy", zh: "我覺得好累。", en: "I feel so tired.",
@@ -381,29 +274,21 @@ export const SENTENCES = [
   { id: "e67", set: "easy", zh: "你有空嗎？", en: "Do you have a minute?" },
   { id: "e68", set: "easy", zh: "我們去買菜吧。", en: "Let's go grocery shopping.",
     alts: [
-          "let us go grocery shopping.",
-          "let's go grocery shopping."
+          "Let us go grocery shopping."
     ] },
   { id: "e69", set: "easy", zh: "你能幫我嗎？", en: "Can you help me?",
     alts: [
           "Could you help me?",
           "Can you help me please?",
           "Could you please help me?",
-          "Can you assist me?",
           "Can you please help me?",
-          "Could you assist me?",
-          "Could you help me please?",
-          "Can you assist me please?",
-          "Could you please assist me?",
-          "Can you please assist me?"
+          "Could you help me please?"
     ] },
   { id: "e70", set: "easy", zh: "這個有貨嗎？", en: "Is this in stock?" },
   { id: "e71", set: "easy", zh: "謝謝你的幫助。", en: "Thank you for the help.",
     alts: [
-          "Thank you for the assist.",
           "Thanks for the help.",
           "Thank you for helping.",
-          "Thanks for the assist.",
           "Thanks for helping."
     ] },
   { id: "e72", set: "easy", zh: "你在排隊嗎？", en: "Are you in line?" },
@@ -436,12 +321,7 @@ export const SENTENCES = [
           "I'm coming.",
           "I am coming."
     ] },
-  { id: "e81", set: "easy", zh: "我終於到家了。", en: "I finally get home.",
-    alts: [
-          "I finally see home.",
-          "I finally know home.",
-          "I finally understand home."
-    ] },
+  { id: "e81", set: "easy", zh: "我終於到家了。", en: "I finally get home." },
   { id: "e82", set: "easy", zh: "你今天好早。", en: "You're early today.",
     alts: [
           "You are early today."
@@ -450,13 +330,7 @@ export const SENTENCES = [
   { id: "e84", set: "easy", zh: "我坐在沙發上。", en: "I sit on the couch." },
   { id: "e85", set: "easy", zh: "你看到我的手機了嗎？", en: "Did you see my phone?",
     alts: [
-          "Did you know my phone?",
-          "Did you understand my phone?",
-          "Did you get my phone?",
-          "Did you see my mobile?",
-          "Did you know my mobile?",
-          "Did you understand my mobile?",
-          "Did you get my mobile?"
+          "Did you see my mobile?"
     ] },
   { id: "e86", set: "easy", zh: "我沒看到。", en: "I haven't seen it." },
   { id: "e87", set: "easy", zh: "你在做什麼？", en: "What are you doing?" },
@@ -466,23 +340,19 @@ export const SENTENCES = [
     ] },
   { id: "e89", set: "easy", zh: "你今天過得怎麼樣？", en: "How was your day?" },
   { id: "e90", set: "easy", zh: "我今天很忙。", en: "I had a busy day." },
-  { id: "e91", set: "easy", zh: "你週六有空嗎？", en: "You free on Saturday?",
+  { id: "e91", set: "easy", zh: "你週六有空嗎？", en: "Are you free on Saturday?",
     alts: [
-          "Are you free on Saturday?",
           "Are you available on Saturday?"
     ] },
   { id: "e92", set: "easy", zh: "我們這週末見面吧。", en: "Let's meet this weekend.",
     alts: [
-          "let us meet this weekend.",
-          "let's meet this weekend."
+          "Let us meet this weekend."
     ] },
   { id: "e93", set: "easy", zh: "聽起來不錯。", en: "Sounds good to me.",
     alts: [
           "Sounds great to me.",
-          "Sounds nice to me.",
           "Sounds good.",
-          "Sounds great.",
-          "Sounds nice."
+          "Sounds great."
     ] },
   { id: "e94", set: "easy", zh: "晚飯吃什麼？", en: "What's for dinner?",
     alts: [
@@ -490,8 +360,7 @@ export const SENTENCES = [
     ] },
   { id: "e95", set: "easy", zh: "我們一起吃吧。", en: "Let's eat together.",
     alts: [
-          "let us eat together.",
-          "let's eat together."
+          "Let us eat together."
     ] },
   { id: "e96", set: "easy", zh: "請把鹽遞給我。", en: "Please pass the salt." },
   { id: "e97", set: "easy", zh: "我來洗碗。", en: "I'll wash the dishes.",
@@ -509,35 +378,26 @@ export const SENTENCES = [
           "How are you doing lately?"
     ] },
   { id: "m102", set: "medium", zh: "你今天看起來真棒。", en: "You look awesome today." },
-  { id: "m103", set: "medium", zh: "好久不見了。", en: "It's been a long time.",
-    alts: [
-          "It is been a long time."
-    ] },
+  { id: "m103", set: "medium", zh: "好久不見了。", en: "It's been a long time." },
   { id: "m104", set: "medium", zh: "你一點都沒變。", en: "You haven't changed at all." },
   { id: "m105", set: "medium", zh: "我們多聚聚吧。", en: "Let's hang out more often.",
     alts: [
-          "let us hang out more often.",
-          "let's hang out more often."
+          "Let us hang out more often."
     ] },
   { id: "m106", set: "medium", zh: "今天星期幾？", en: "What day is it today?" },
   { id: "m107", set: "medium", zh: "真不敢相信已經週五了。", en: "I can't believe it's Friday.",
     alts: [
           "I cannot believe it's Friday.",
-          "I could't believe it's Friday.",
           "I can't believe it is Friday.",
-          "I could't believe it is Friday.",
           "I cannot believe it is Friday."
     ] },
   { id: "m108", set: "medium", zh: "我心情很好。", en: "I'm in a good mood.",
     alts: [
           "I am in a good mood.",
           "I'm in a great mood.",
-          "I'm in a nice mood.",
           "I feel good today.",
           "I am in a great mood.",
-          "I am in a nice mood.",
-          "I feel great today.",
-          "I feel nice today."
+          "I feel great today."
     ] },
   { id: "m109", set: "medium", zh: "今天天氣怎麼樣？", en: "How's the weather today?" },
   { id: "m110", set: "medium", zh: "今天冷得要命。", en: "It's freezing cold today.",
@@ -550,7 +410,6 @@ export const SENTENCES = [
     alts: [
           "It is raining heavily outside.",
           "It's raining hard outside.",
-          "It's raining difficult outside.",
           "It is raining hard outside."
     ] },
   { id: "m112", set: "medium", zh: "今天終於放晴了。", en: "It's finally clearing up today.",
@@ -571,11 +430,7 @@ export const SENTENCES = [
   { id: "m119", set: "medium", zh: "我常聽人提起你。", en: "I've heard a lot about you.",
     alts: [
           "I have heard a lot about you.",
-          "I've heard a ton about you.",
-          "I've heard a plenty about you.",
           "I've heard so much about you.",
-          "I have heard a ton about you.",
-          "I have heard a plenty about you.",
           "I have heard so much about you."
     ] },
   { id: "m120", set: "medium", zh: "我想我們有共同的朋友。", en: "I think we have mutual friends." },
@@ -623,10 +478,8 @@ export const SENTENCES = [
     ] },
   { id: "m133", set: "medium", zh: "我們去散步吧。", en: "Let's go for a walk.",
     alts: [
-          "let us go for a walk.",
           "Let us go for a walk.",
-          "Shall we go for a walk?",
-          "let's go for a walk."
+          "Shall we go for a walk?"
     ] },
   { id: "m134", set: "medium", zh: "你到底有多高？", en: "How tall are you exactly?" },
   { id: "m135", set: "medium", zh: "我身高五英尺八英寸。", en: "I'm five feet eight inches.",
@@ -671,47 +524,33 @@ export const SENTENCES = [
     ] },
   { id: "m147", set: "medium", zh: "你想跟我們一起嗎？", en: "Do you want to join us?",
     alts: [
-          "Would you like to join us?",
-          "Wanna join us?"
+          "Would you like to join us?"
     ] },
   { id: "m148", set: "medium", zh: "讓我看看行程。", en: "Let me check the schedule.",
     alts: [
-          "Let me bill the schedule.",
           "Let me check my schedule.",
           "I'll check the schedule.",
-          "Let me bill my schedule.",
-          "I'll bill the schedule.",
           "I will check the schedule."
     ] },
   { id: "m149", set: "medium", zh: "我很期待。", en: "I'm looking forward to it.",
     alts: [
           "I am looking forward to it.",
           "I can't wait.",
-          "I could't wait.",
           "I cannot wait."
     ] },
   { id: "m150", set: "medium", zh: "你收到我的郵件了嗎？", en: "Did you get my email?",
     alts: [
-          "Did you see my email?",
-          "Did you know my email?",
-          "Did you understand my email?",
           "Did you get my mail?",
           "Have you got my email?",
           "Did you receive my email?",
           "Did you see my mail?",
-          "Did you know my mail?",
-          "Did you understand my mail?",
           "Have you got my mail?",
           "Did you receive my mail?"
     ] },
   { id: "m151", set: "medium", zh: "我在等回覆。", en: "I'm waiting for a reply.",
     alts: [
           "I am waiting for a reply.",
-          "I'm waiting for a respond.",
-          "I'm waiting for a answer.",
           "I'm waiting for a response.",
-          "I am waiting for a respond.",
-          "I am waiting for a answer.",
           "I am waiting for a response."
     ] },
   { id: "m152", set: "medium", zh: "我不確定該怎麼辦。", en: "I'm not sure what to do.",
@@ -722,11 +561,9 @@ export const SENTENCES = [
     ] },
   { id: "m153", set: "medium", zh: "我們一起想辦法吧。", en: "Let's find a solution together.",
     alts: [
-          "let us find a solution together.",
           "Let us find a solution together.",
           "Let's solve this together.",
-          "let's find a solution together.",
-          "let us solve this together."
+          "Let us solve this together."
     ] },
   { id: "m154", set: "medium", zh: "我該改變主意嗎？", en: "Should I change my mind?",
     alts: [
@@ -740,14 +577,8 @@ export const SENTENCES = [
     ] },
   { id: "m156", set: "medium", zh: "你已經盡全力了。", en: "You've already done your best.",
     alts: [
-          "You've already finished your best.",
-          "You've already completed your best.",
           "You have already done your best.",
-          "You've done your best.",
-          "You have already finished your best.",
-          "You have already completed your best.",
-          "You've finished your best.",
-          "You've completed your best."
+          "You've done your best."
     ] },
   { id: "m157", set: "medium", zh: "抱歉打擾你了。", en: "I'm sorry to disturb you.",
     alts: [
@@ -769,17 +600,14 @@ export const SENTENCES = [
   { id: "m160", set: "medium", zh: "現在方便嗎？", en: "Is this a good time?",
     alts: [
           "Is this a great time?",
-          "Is this a nice time?",
           "Is now a good time?",
           "Are you free to talk?",
-          "Is now a great time?",
-          "Is now a nice time?"
+          "Is now a great time?"
     ] },
   { id: "m161", set: "medium", zh: "你講話斷斷續續的。", en: "You're breaking up.",
     alts: [
           "You are breaking up.",
           "I can't hear you clearly.",
-          "I could't hear you clearly.",
           "I cannot hear you clearly."
     ] },
   { id: "m162", set: "medium", zh: "我改發簡訊給你。", en: "I'll text you instead.",
@@ -798,24 +626,14 @@ export const SENTENCES = [
           "I get your point.",
           "I know what you're saying.",
           "I understand what you're saying.",
-          "I know what you mean",
-          "I understand what you mean",
-          "I get what you mean",
-          "I see your point",
           "I know your point.",
           "I see what you're saying.",
-          "I get what you're saying.",
-          "I see what you mean",
-          "I know your point",
-          "I understand your point",
-          "I get your point"
+          "I get what you're saying."
     ] },
   { id: "m164", set: "medium", zh: "我們稍後再談。", en: "Let's talk about it later.",
     alts: [
-          "let us talk about it later.",
           "Let us talk about it later.",
           "We can talk later.",
-          "let's talk about it later.",
           "We could talk later."
     ] },
   { id: "m165", set: "medium", zh: "我今天不太舒服。", en: "I'm not feeling well today.",
@@ -829,23 +647,18 @@ export const SENTENCES = [
     ] },
   { id: "m166", set: "medium", zh: "我頭疼得厲害。", en: "I have a terrible headache.",
     alts: [
-          "I've a terrible headache.",
           "I have a bad headache.",
-          "I have a headache.",
-          "I've a bad headache.",
-          "I've a headache."
+          "I have a headache."
     ] },
   { id: "m167", set: "medium", zh: "我一直在打噴嚏。", en: "I can't stop sneezing.",
     alts: [
           "I cannot stop sneezing.",
-          "I could't stop sneezing.",
           "I keep sneezing."
     ] },
   { id: "m168", set: "medium", zh: "我對花生過敏。", en: "I'm allergic to peanuts.",
     alts: [
           "I am allergic to peanuts.",
-          "I have a peanut allergy.",
-          "I've a peanut allergy."
+          "I have a peanut allergy."
     ] },
   { id: "m169", set: "medium", zh: "我很擔心你。", en: "I'm worried about you.",
     alts: [
@@ -857,9 +670,7 @@ export const SENTENCES = [
     alts: [
           "I am feeling much better now.",
           "I feel a lot better now.",
-          "I'm feeling much better now.",
-          "I feel a ton better now.",
-          "I feel a plenty better now."
+          "I'm feeling much better now."
     ] },
   { id: "m171", set: "medium", zh: "謝謝你的支援，我很感激。", en: "I'm grateful for your support.",
     alts: [
@@ -869,11 +680,8 @@ export const SENTENCES = [
     ] },
   { id: "m172", set: "medium", zh: "可以給我選單嗎？", en: "May I have a menu?",
     alts: [
-          "May I've a menu?",
           "Can I have a menu?",
-          "Could I have a menu?",
-          "Can I've a menu?",
-          "Could I've a menu?"
+          "Could I have a menu?"
     ] },
   { id: "m173", set: "medium", zh: "你有什麼推薦？", en: "What do you recommend?",
     alts: [
@@ -900,9 +708,6 @@ export const SENTENCES = [
     alts: [
           "Could we have some water?",
           "Can we get some water?",
-          "Can we see some water?",
-          "Can we know some water?",
-          "Can we understand some water?",
           "Could we get some water?"
     ] },
   { id: "m178", set: "medium", zh: "這不是我點的。", en: "This isn't what I ordered.",
@@ -940,31 +745,18 @@ export const SENTENCES = [
   { id: "m184", set: "medium", zh: "我今天玩得很開心。", en: "I had a great time today.",
     alts: [
           "I had a good time today.",
-          "I had a nice time today.",
           "I had a wonderful time today.",
           "I really enjoyed today."
     ] },
   { id: "m185", set: "medium", zh: "希望很快能再見到你。", en: "I'd love to see you soon.",
     alts: [
-          "I'd love to know you soon.",
-          "I'd love to understand you soon.",
-          "I'd love to get you soon.",
           "I would love to see you soon.",
-          "I'd like to see you soon.",
-          "I would love to know you soon.",
-          "I would love to understand you soon.",
-          "I would love to get you soon.",
-          "I'd like to know you soon.",
-          "I'd like to understand you soon.",
-          "I'd like to get you soon."
+          "I'd like to see you soon."
     ] },
   { id: "m186", set: "medium", zh: "你剪頭髮了嗎？", en: "Did you have a haircut?",
     alts: [
           "Did you get a haircut?",
-          "Have you had a haircut?",
-          "Did you see a haircut?",
-          "Did you know a haircut?",
-          "Did you understand a haircut?"
+          "Have you had a haircut?"
     ] },
   { id: "m187", set: "medium", zh: "你最喜歡哪部電影？", en: "What's your favourite movie?",
     alts: [
@@ -1000,7 +792,6 @@ export const SENTENCES = [
     alts: [
           "This is a little too expensive.",
           "It's a bit too expensive.",
-          "This is a small too expensive.",
           "It is a bit too expensive."
     ] },
   { id: "m191", set: "medium", zh: "我該買這件襯衫嗎？", en: "Should I buy this shirt?",
@@ -1008,10 +799,7 @@ export const SENTENCES = [
           "Should I purchase this shirt?",
           "Do you think I should buy this shirt?",
           "Should I get this shirt?",
-          "Do you think I should purchase this shirt?",
-          "Should I see this shirt?",
-          "Should I know this shirt?",
-          "Should I understand this shirt?"
+          "Do you think I should purchase this shirt?"
     ] },
   { id: "m192", set: "medium", zh: "你更喜歡哪個顏色？", en: "Which color do you prefer?",
     alts: [
@@ -1039,11 +827,8 @@ export const SENTENCES = [
   { id: "m196", set: "medium", zh: "你能幫我洗衣服嗎？", en: "Can you help with laundry?",
     alts: [
           "Could you help with laundry?",
-          "Can you assist with laundry?",
           "Can you help me with the laundry?",
-          "Could you assist with laundry?",
-          "Could you help me with the laundry?",
-          "Can you assist me with the laundry?"
+          "Could you help me with the laundry?"
     ] },
   { id: "m197", set: "medium", zh: "我每週吸塵兩次。", en: "I vacuum twice a week.",
     alts: [
@@ -1057,31 +842,18 @@ export const SENTENCES = [
     ] },
   { id: "m199", set: "medium", zh: "我今天有一大堆工作。", en: "I have a ton of work today.",
     alts: [
-          "I've a ton of work today.",
           "I have a lot of work today.",
-          "I have a plenty of work today.",
           "I've got tons of work today.",
-          "I've a lot of work today.",
-          "I've a plenty of work today.",
           "I have got tons of work today."
     ] },
   { id: "m200", set: "medium", zh: "我明天請假一天。", en: "I'm taking a day off tomorrow.",
     alts: [
           "I am taking a day off tomorrow.",
-          "I have tomorrow off.",
-          "I've tomorrow off."
+          "I have tomorrow off."
     ] },
-  { id: "a201", set: "advanced", zh: "雨下了一整天。", en: "It's been raining all day long.",
-    alts: [
-          "It is been raining all day long."
-    ] },
+  { id: "a201", set: "advanced", zh: "雨下了一整天。", en: "It's been raining all day long." },
   { id: "a202", set: "advanced", zh: "你最好帶把傘。", en: "You'd better bring an umbrella with you." },
-  { id: "a203", set: "advanced", zh: "請問，去商場怎麼走？", en: "Excuse me, how do I get to the mall?",
-    alts: [
-          "Excuse me, how do I see to the mall?",
-          "Excuse me, how do I know to the mall?",
-          "Excuse me, how do I understand to the mall?"
-    ] },
+  { id: "a203", set: "advanced", zh: "請問，去商場怎麼走？", en: "Excuse me, how do I get to the mall?" },
   { id: "a204", set: "advanced", zh: "直走，到拐角左轉。", en: "Go straight and turn left at the corner." },
   { id: "a205", set: "advanced", zh: "我們認識很久了。", en: "We've known each other for a long time." },
   { id: "a206", set: "advanced", zh: "謝謝你一直支援我。", en: "Thanks for always having my back.",
@@ -1113,17 +885,7 @@ export const SENTENCES = [
   { id: "a220", set: "advanced", zh: "暴風雨終於要過去了。", en: "The storm is finally moving out." },
   { id: "a221", set: "advanced", zh: "我還是不習慣這裡的天氣。", en: "I still can't get used to the weather here.",
     alts: [
-          "I still cannot get used to the weather here.",
-          "I still can't see used to the weather here.",
-          "I still can't know used to the weather here.",
-          "I still can't understand used to the weather here.",
-          "I still could't get used to the weather here.",
-          "I still cannot see used to the weather here.",
-          "I still cannot know used to the weather here.",
-          "I still cannot understand used to the weather here.",
-          "I still could't see used to the weather here.",
-          "I still could't know used to the weather here.",
-          "I still could't understand used to the weather here."
+          "I still cannot get used to the weather here."
     ] },
   { id: "a222", set: "advanced", zh: "你現在有交往物件嗎？", en: "Are you seeing anyone right now?" },
   { id: "a223", set: "advanced", zh: "我單身有一段時間了。", en: "I've been single for a while.",
@@ -1139,9 +901,7 @@ export const SENTENCES = [
   { id: "a227", set: "advanced", zh: "這個用英語怎麼說？", en: "What do you call this in English?",
     alts: [
           "How do you say this in English?",
-          "How do you call this in English?",
           "How do you say it in English?",
-          "How do you call it in English?",
           "What's this called in English?",
           "What is this called in English?",
           "How can I say this in English?",
@@ -1155,13 +915,7 @@ export const SENTENCES = [
   { id: "a230", set: "advanced", zh: "我想要一杯杏仁奶卡布奇諾。", en: "I'd like a cappuccino with almond milk." },
   { id: "a231", set: "advanced", zh: "可以再加一份濃縮咖啡嗎？", en: "Can I get an extra shot of espresso?",
     alts: [
-          "Can I see an extra shot of espresso?",
-          "Can I know an extra shot of espresso?",
-          "Can I understand an extra shot of espresso?",
-          "Could I get an extra shot of espresso?",
-          "Could I see an extra shot of espresso?",
-          "Could I know an extra shot of espresso?",
-          "Could I understand an extra shot of espresso?"
+          "Could I get an extra shot of espresso?"
     ] },
   { id: "a232", set: "advanced", zh: "你襯衫穿反了。", en: "You're wearing your shirt backwards.",
     alts: [
@@ -1169,8 +923,7 @@ export const SENTENCES = [
     ] },
   { id: "a233", set: "advanced", zh: "那件外套你穿很好看。", en: "That jacket looks great on you.",
     alts: [
-          "That jacket looks good on you.",
-          "That jacket looks nice on you."
+          "That jacket looks good on you."
     ] },
   { id: "a234", set: "advanced", zh: "你長得像我一個朋友。", en: "You look like a friend of mine." },
   { id: "a235", set: "advanced", zh: "下班後要不要去喝一杯？", en: "Would you like to have a drink after work?" },
@@ -1181,18 +934,11 @@ export const SENTENCES = [
   { id: "a237", set: "advanced", zh: "我哥哥有時真讓我抓狂。", en: "My brother drives me crazy sometimes." },
   { id: "a238", set: "advanced", zh: "他很有幽默感。", en: "He has a great sense of humor.",
     alts: [
-          "He has a good sense of humor.",
-          "He has a nice sense of humor."
+          "He has a good sense of humor."
     ] },
   { id: "a239", set: "advanced", zh: "你的電話我打不通。", en: "I couldn't get through to your phone.",
     alts: [
-          "I couldn't see through to your phone.",
-          "I couldn't know through to your phone.",
-          "I couldn't understand through to your phone.",
-          "I couldn't get through to your mobile.",
-          "I couldn't see through to your mobile.",
-          "I couldn't know through to your mobile.",
-          "I couldn't understand through to your mobile."
+          "I couldn't get through to your mobile."
     ] },
   { id: "a240", set: "advanced", zh: "抱歉讓你久等了。", en: "Sorry for keeping you waiting." },
   { id: "a241", set: "advanced", zh: "我正在打另一個電話。", en: "I'm on another call right now.",
@@ -1202,30 +948,14 @@ export const SENTENCES = [
   { id: "a242", set: "advanced", zh: "你今天怎麼這麼低落？", en: "Why are you feeling so down today?" },
   { id: "a243", set: "advanced", zh: "我們出去走走透透氣吧。", en: "Let's take a walk and get some fresh air.",
     alts: [
-          "let us take a walk and get some fresh air.",
-          "Let's take a walk and see some fresh air.",
-          "Let's take a walk and know some fresh air.",
-          "Let's take a walk and understand some fresh air.",
-          "let us take a walk and see some fresh air.",
-          "let us take a walk and know some fresh air.",
-          "let us take a walk and understand some fresh air.",
-          "let's take a walk and get some fresh air."
+          "Let us take a walk and get some fresh air."
     ] },
   { id: "a244", set: "advanced", zh: "我咳了一整晚。", en: "I've been coughing all night.",
     alts: [
           "I have been coughing all night."
     ] },
-  { id: "a245", set: "advanced", zh: "記得要喝足夠的水。", en: "Make sure to drink plenty of water.",
-    alts: [
-          "Make sure to drink lot of water.",
-          "Make sure to drink ton of water."
-    ] },
-  { id: "a246", set: "advanced", zh: "我可能該儘快去看醫生。", en: "I should probably see a doctor soon.",
-    alts: [
-          "I should probably know a doctor soon.",
-          "I should probably understand a doctor soon.",
-          "I should probably get a doctor soon."
-    ] },
+  { id: "a245", set: "advanced", zh: "記得要喝足夠的水。", en: "Make sure to drink plenty of water." },
+  { id: "a246", set: "advanced", zh: "我可能該儘快去看醫生。", en: "I should probably see a doctor soon." },
   { id: "a247", set: "advanced", zh: "這個藥我要多久吃一次？", en: "How often do I need to take this medicine?" },
   { id: "a248", set: "advanced", zh: "有什麼副作用嗎？", en: "Are there any side effects?" },
   { id: "a249", set: "advanced", zh: "我可以換成大號嗎？", en: "Can I exchange this for a large size?",
@@ -1242,22 +972,15 @@ export const SENTENCES = [
     alts: [
           "I am thinking about getting a dog."
     ] },
-  { id: "a252", set: "advanced", zh: "你為什麼不試試看？", en: "Why don't you give it a try?",
-    alts: [
-          "Why do not you give it a try?"
-    ] },
+  { id: "a252", set: "advanced", zh: "你為什麼不試試看？", en: "Why don't you give it a try?" },
   { id: "a253", set: "advanced", zh: "沒什麼好擔心的。", en: "There's nothing to worry about." },
   { id: "a254", set: "advanced", zh: "今晚我們叫外賣吧。", en: "Let's order takeout tonight instead.",
     alts: [
-          "let us order takeout tonight instead.",
+          "Let us order takeout tonight instead.",
           "Let's order takeaway tonight instead.",
           "Let's get takeout tonight instead.",
-          "let's order takeout tonight instead.",
-          "let us order takeaway tonight instead.",
-          "Let's see takeout tonight instead.",
-          "Let's know takeout tonight instead.",
-          "Let's understand takeout tonight instead.",
-          "let us get takeout tonight instead."
+          "Let us order takeaway tonight instead.",
+          "Let us get takeout tonight instead."
     ] },
   { id: "a255", set: "advanced", zh: "這正是我想的。", en: "That's exactly what I was thinking.",
     alts: [
@@ -1289,8 +1012,7 @@ export const SENTENCES = [
   { id: "a264", set: "advanced", zh: "服務費是否已包含在內？", en: "Is service charge included?" },
   { id: "a265", set: "advanced", zh: "你最近看了什麼好電影嗎？", en: "Have you seen any good movies lately?",
     alts: [
-          "Have you seen any great movies lately?",
-          "Have you seen any nice movies lately?"
+          "Have you seen any great movies lately?"
     ] },
   { id: "a266", set: "advanced", zh: "你喜歡什麼型別的音樂？", en: "What kind of music do you like?" },
   { id: "a267", set: "advanced", zh: "我花太多時間在社交媒體上。", en: "I spend too much time on social media." },
@@ -1303,24 +1025,12 @@ export const SENTENCES = [
           "I look like my mom.",
           "I'm a lot like my mother.",
           "I take after my mum a lot.",
-          "I take after my mother a ton.",
-          "I take after my mother a plenty.",
-          "I take after my mom a ton.",
-          "I take after my mom a plenty.",
           "I look like my mom a lot.",
           "I look like my mum a lot.",
-          "I look like my mother a ton.",
-          "I look like my mother a plenty.",
           "I look a lot like my mom.",
           "I look a lot like my mum.",
-          "I look a ton like my mother.",
-          "I look a plenty like my mother.",
-          "I look like my mother.",
-          "I look like my mum.",
           "I'm a lot like my mom.",
-          "I'm a lot like my mum.",
-          "I'm a ton like my mother.",
-          "I'm a plenty like my mother."
+          "I'm a lot like my mum."
     ] },
   { id: "a270", set: "advanced", zh: "我很不擅長背東西。", en: "I'm terrible at memorizing things.",
     alts: [
@@ -1346,10 +1056,7 @@ export const SENTENCES = [
           "Can you take a look at this for me?"
     ] },
   { id: "a275", set: "advanced", zh: "單程票多少錢？", en: "How much is a one-way ticket?" },
-  { id: "a276", set: "advanced", zh: "附近有免費停車嗎？", en: "Is there free parking nearby?",
-    alts: [
-          "Is there free parking near?"
-    ] },
+  { id: "a276", set: "advanced", zh: "附近有免費停車嗎？", en: "Is there free parking nearby?" },
   { id: "a277", set: "advanced", zh: "你聽說昨天發生什麼了嗎？", en: "Did you hear what happened yesterday?" },
   { id: "a278", set: "advanced", zh: "好像有點誤會。", en: "There seems to be a misunderstanding." },
   { id: "a279", set: "advanced", zh: "你這週末有空嗎？", en: "Are you free this coming weekend?" },
@@ -1384,31 +1091,14 @@ export const SENTENCES = [
     ] },
   { id: "a289", set: "advanced", zh: "我們開始開會吧。", en: "Let's get started with the meeting.",
     alts: [
-          "let us get started with the meeting.",
-          "Let's see started with the meeting.",
-          "Let's know started with the meeting.",
-          "Let's understand started with the meeting.",
-          "let us see started with the meeting.",
-          "let us know started with the meeting.",
-          "let us understand started with the meeting.",
-          "let's get started with the meeting."
+          "Let us get started with the meeting."
     ] },
   { id: "a290", set: "advanced", zh: "不知怎麼的，我沒收到你的訊息。", en: "I didn't receive your message somehow." },
-  { id: "a291", set: "advanced", zh: "我得當面跟她談談。", en: "I have to talk to her in person.",
-    alts: [
-          "I've to talk to her in person."
-    ] },
+  { id: "a291", set: "advanced", zh: "我得當面跟她談談。", en: "I have to talk to her in person." },
   { id: "a292", set: "advanced", zh: "我們意見並不總是一致。", en: "We don't see eye to eye on everything.",
     alts: [
           "We do not see eye to eye on everything.",
-          "We don't know eye to eye on everything.",
-          "We don't understand eye to eye on everything.",
-          "We don't get eye to eye on everything.",
           "We don't always agree on everything.",
-          "We disagree sometimes.",
-          "We do not know eye to eye on everything.",
-          "We do not understand eye to eye on everything.",
-          "We do not get eye to eye on everything.",
           "We do not always agree on everything."
     ] },
   { id: "a293", set: "advanced", zh: "換成你會怎麼做？", en: "What would you do in my situation?" },
@@ -1423,12 +1113,7 @@ export const SENTENCES = [
     alts: [
           "It is never too late to learn something new."
     ] },
-  { id: "a299", set: "advanced", zh: "我大概該走了。", en: "I should probably get going now.",
-    alts: [
-          "I should probably see going now.",
-          "I should probably know going now.",
-          "I should probably understand going now."
-    ] },
+  { id: "a299", set: "advanced", zh: "我大概該走了。", en: "I should probably get going now." },
   { id: "a300", set: "advanced", zh: "再次見到你真開心。", en: "It was so great seeing you again.",
     alts: [
           "It was so good seeing you again.",
